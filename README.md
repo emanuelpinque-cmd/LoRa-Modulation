@@ -355,3 +355,7 @@ Puntos a tener en cuenta:
 - [ ] Recepción por aire de una trama completa (preámbulo + datos) entre dos Plutos.
 - [ ] Renombrar `getBER` a `getSER` y agregar una BER real si se codifican bits.
 - [ ] Mover el código suelto de `main.py` y `SDRtest.py` bajo `if __name__ == "__main__":`.
+
+## Licencia
+
+Publicado bajo la [licencia MIT](LICENSE).
